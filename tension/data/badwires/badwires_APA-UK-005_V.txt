@@ -1,0 +1,5 @@
+APA-UK-005 - Layer V, Side A:
+  Missing wire_numbers: 8, 9
+APA-UK-005 - Layer V, Side B:
+  All wires measured
+
